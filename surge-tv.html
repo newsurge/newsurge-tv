@@ -241,7 +241,7 @@ body,.rs-brand,.rs-tag,.rs-chan .onnow,.rs-tm-text,.rs-pray-name,.rs-pray-title,
       <video class="rs-vbg" id="rstvBg" muted playsinline preload="auto" aria-hidden="true"></video>
       <video id="rstv" muted autoplay playsinline x-webkit-airplay="allow" preload="auto"></video>
       <div class="rs-wx" id="rsWx" aria-hidden="true">
-        <div class="rs-wx-head"><span class="rs-wx-logo"><span class="rs-logo sm lg-wx">⛅</span>RETRO WEATHER</span><span class="rs-wx-city">Decatur, Alabama</span><span class="rs-wx-clock" id="rsWxClock"></span></div>
+        <div class="rs-wx-head"><span class="rs-wx-logo"><span class="rs-logo sm lg-wx">☁︎</span>RETRO WEATHER</span><span class="rs-wx-city">Decatur, Alabama</span><span class="rs-wx-clock" id="rsWxClock"></span></div>
         <div class="rs-wx-panel" id="rsWxP0"><p class="rs-wx-ptitle">CURRENT CONDITIONS · DECATUR, AL</p><p class="rs-wx-narr">Tuning the weather wire…</p></div>
         <div class="rs-wx-panel" id="rsWxP1"></div>
         <div class="rs-wx-panel" id="rsWxP2"></div>
@@ -250,7 +250,7 @@ body,.rs-brand,.rs-tag,.rs-chan .onnow,.rs-tm-text,.rs-pray-name,.rs-pray-title,
         <div class="rs-wx-tick" id="rsWxTick">LOCAL ON THE 8s · DECATUR, ALABAMA · THE ONLY CITY ON THIS CHANNEL</div>
       </div>
       <div class="rs-tm" id="rsTm" aria-hidden="true">
-        <div class="rs-tm-head"><span class="rs-logo sm lg-time">🕰</span><span class="rs-tm-name">THE TIME MACHINE</span><span class="rs-tm-sub">DECATUR &amp; ALABAMA · THEN</span><span class="rs-tm-mode" id="rsTmMode">PHOTOGRAPH</span></div>
+        <div class="rs-tm-head"><span class="rs-logo sm lg-time">◷</span><span class="rs-tm-name">THE TIME MACHINE</span><span class="rs-tm-sub">DECATUR &amp; ALABAMA · THEN</span><span class="rs-tm-mode" id="rsTmMode">PHOTOGRAPH</span></div>
         <div class="rs-tm-stage">
           <img class="rs-tm-img" id="rsTmImgA" alt="Historical photograph from Decatur or Alabama">
           <img class="rs-tm-img" id="rsTmImgB" alt="" aria-hidden="true">
@@ -263,7 +263,7 @@ body,.rs-brand,.rs-tag,.rs-chan .onnow,.rs-tm-text,.rs-pray-name,.rs-pray-title,
         <div class="rs-tm-tick">THE TIME MACHINE · OLD DECATUR &amp; ALABAMA · EVERY VIEWER RIDES THE SAME YEARS · RETRO SURGE TV</div>
       </div>
       <div class="rs-pray" id="rsPray" aria-hidden="true">
-        <div class="rs-pray-head"><span class="rs-logo sm lg-oratory">🕯</span><span class="rs-pray-name">THE ORATORY</span><span class="rs-pray-motto">BEAD BY BEAD</span><span class="rs-pray-draft">DRAFT STREAM</span></div>
+        <div class="rs-pray-head"><span class="rs-logo sm lg-oratory">†</span><span class="rs-pray-name">THE ORATORY</span><span class="rs-pray-motto">BEAD BY BEAD</span><span class="rs-pray-draft">DRAFT STREAM</span></div>
         <div class="rs-pray-card">
           <p class="rs-pray-block" id="rsPrayBlock">THE ORATORY</p>
           <p class="rs-pray-title" id="rsPrayTitle">A moment of quiet</p>
@@ -274,7 +274,7 @@ body,.rs-brand,.rs-tag,.rs-chan .onnow,.rs-tm-text,.rs-pray-name,.rs-pray-title,
         <div class="rs-pray-foot">THE ORATORY · A PRAYER STREAM IN DRAFT · TRADITIONAL PRAYERS, PUBLIC DOMAIN</div>
       </div>
       <div class="rs-brief" id="rsBrief" aria-hidden="true">
-        <div class="rs-brief-head"><span class="rs-logo sm lg-talk">🎙</span><span style="font-family:Silkscreen,monospace;letter-spacing:.1em">THE SURGE REPORT</span><span class="rs-brief-ed" id="rsBriefEd" hidden>THE BRIEF</span></div>
+        <div class="rs-brief-head"><span class="rs-logo sm lg-talk">⚡︎</span><span style="font-family:Silkscreen,monospace;letter-spacing:.1em">THE SURGE REPORT</span><span class="rs-brief-ed" id="rsBriefEd" hidden>THE BRIEF</span></div>
         <div class="rs-brief-card">
           <p class="rs-brief-kick" id="rsBriefKick">THE BRIEF</p>
           <p class="rs-brief-h" id="rsBriefH">—</p>
@@ -284,7 +284,7 @@ body,.rs-brand,.rs-tag,.rs-chan .onnow,.rs-tm-text,.rs-pray-name,.rs-pray-title,
       <canvas class="rs-static" id="rsStatic" width="240" height="135"></canvas>
       <div class="rs-osd" id="rsOsd">CH 1</div>
       <div class="rs-ident" id="rsIdent"><span id="rsIdentLogo"></span><span class="ch" id="rsIdentCh">CH 1</span><span class="nm" id="rsIdentName">—</span><span class="tg" id="rsIdentTag">—</span></div>
-      <button class="rs-filmchip" id="rsFilmChip" type="button">🕯 RETURN TO THE PRAYER STREAM</button>
+      <button class="rs-filmchip" id="rsFilmChip" type="button">† RETURN TO THE PRAYER STREAM</button>
       <div class="rs-scan"></div><div class="rs-glare"></div><div class="rs-glass"></div>
       <div class="rs-bug"><span id="rsBugLogo"></span><span class="rs-dot"></span><span id="rsBug">RETRO SURGE · LIVE</span></div>
       <div class="rs-msg" id="rsmsg">TUNING THE SET…</div>
@@ -1252,6 +1252,91 @@ fetch('surge-tv-playlist.json',{cache:'no-cache'}).then(function(r){return r.jso
   },1000);
   clockEl.textContent='CH '+(chIdx+1)+' · '+fmtClock(new Date())+' · VIEWERS SYNCED';
 }).catch(function(){msg.textContent='THE REEL WOULD NOT LOAD — REFRESH TO RETRY';nowEl.textContent='Off air (for a second)';});
+})();
+</script>
+<style id="ns-liquid-tv">
+/* ==== Nov 24 2026: LIQUID GLASS scroll layer (scroll-scoped) + prismatic
+   ASCII echo — matches the main page's ns-liquid pass. Glass lives ONLY on
+   the scroll experience: page scrollbar + prismatic scroll-progress line. */
+html{scrollbar-width:thin;scrollbar-color:rgba(96,190,240,.65) rgba(205,240,252,.16)}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:linear-gradient(180deg,rgba(232,249,255,.30),rgba(178,229,250,.14));box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);border-radius:8px}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(255,255,255,.30) 42%,rgba(255,255,255,.05) 58%),linear-gradient(180deg,rgba(208,243,255,.95),rgba(122,206,248,.85) 55%,rgba(66,166,226,.88));border:2px solid rgba(255,255,255,.38);background-clip:padding-box;border-radius:8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -2px 5px rgba(23,110,165,.35)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,rgba(255,255,255,.98),rgba(255,255,255,.38) 42%,rgba(255,255,255,.10) 58%),linear-gradient(180deg,rgba(222,248,255,.98),rgba(150,220,252,.92) 55%,rgba(88,182,238,.92));border:2px solid rgba(255,255,255,.45);background-clip:padding-box}
+::-webkit-scrollbar-corner{background:transparent}
+#ns-scrollprog{position:fixed;top:0;left:0;right:0;height:3px;z-index:10001;pointer-events:none;transform-origin:0 50%;transform:scaleX(0);background-image:linear-gradient(90deg,#ff9eb5,#ffd98a,#a5f5cd,#8cd2ff,#c8aaff,#ff9eb5);background-size:220% 100%;border-radius:0 3px 3px 0;box-shadow:0 1px 10px rgba(140,210,255,.5)}
+::selection{background:rgba(140,215,250,.45);color:#04222f}
+.ns-lg-motif{display:block;margin:2px auto 4px;padding:6px 4px;white-space:pre;overflow:hidden;text-align:center;font-family:ui-monospace,'Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Courier New',monospace;font-size:min(2.9vw,12px);line-height:1.06;letter-spacing:0;background-image:linear-gradient(100deg,#0ea573,#1d8fd1 28%,#7b5cd6 52%,#d65d8f 76%,#e09a2b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 5px rgba(110,210,255,.28))}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){.ns-lg-motif{color:#0ea573;background:none}}
+.ns-uc-badge{display:flex;align-items:center;gap:12px;width:max-content;max-width:calc(100vw - 32px);margin:2px auto 12px;padding:8px 18px;border-radius:999px;font-family:ui-monospace,'Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Courier New',monospace;font-size:10.5px;font-weight:700;letter-spacing:3.5px;color:#a9f5dc;background:linear-gradient(180deg,rgba(10,42,54,.85),rgba(3,18,26,.85));border:1px solid rgba(127,240,200,.5);box-shadow:0 0 24px rgba(56,224,178,.20),inset 0 1px 0 rgba(255,255,255,.25);text-shadow:0 0 8px rgba(110,255,205,.55)}
+.ns-uc-cursor{display:inline-block;color:#ffe9a3;text-shadow:0 0 8px rgba(255,214,110,.8);animation:ns-uc-blink 1.06s steps(1) infinite}
+@keyframes ns-uc-blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.ns-uc-cursor{animation:none}}
+</style>
+<script>
+/* ==== Nov 24 2026: prismatic ASCII TV motif + construction badge +
+   scroll progress — self-contained echo of the main page's layer.
+   Density-mosaic renderer in the ns-ascii tradition; IO-paused;
+   reduced-motion gets the still frame. ==== */
+(function(){
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var prog = document.createElement('div');
+  prog.id = 'ns-scrollprog'; prog.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(prog);
+  var ticking = false;
+  function upd(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (window.scrollY || h.scrollTop || 0) / max : 0;
+    prog.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    prog.style.backgroundPosition = (-(window.scrollY || 0) * 0.35) + 'px 0';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(upd); } }, {passive: true});
+  window.addEventListener('resize', upd); upd();
+
+  var wrap = document.querySelector('.rs-wrap');
+  var top = document.querySelector('.rs-top');
+  if (!wrap || !top) return;
+  var RAMP = ' .:-=+*#%@';
+  function hh(x, y){ var n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return n - Math.floor(n); }
+  function rr(v){ if (v <= 0.03) return ' '; if (v > 1) v = 1; return RAMP[Math.min(9, Math.floor(v * 10))]; }
+  function tvF(x, y, f){
+    var v = 0;
+    if (y === 0 && (x === 14 || x === 30)) v = 1;
+    if (y === 1 && (x === 17 || x === 27)) v = 0.7;
+    if (y === 2 && (x === 20 || x === 24)) v = 0.7;
+    if (x >= 10 && x <= 35 && y >= 2 && y <= 8 && (x === 10 || x === 35 || y === 2 || y === 8)) v = Math.max(v, 0.8);
+    if (x >= 13 && x <= 29 && y >= 3 && y <= 7){
+      v = Math.max(v, hh(x * 13 + f * 7, y * 17) * 0.55);
+      if (((x + f * 2) % 23) < 2) v = Math.max(v, 0.75);
+    }
+    if (x === 32 && (y === 4 || y === 6)) v = Math.max(v, 0.85);
+    if (y === 9 && (x === 14 || x === 31)) v = Math.max(v, 0.7);
+    return v;
+  }
+  var W = 46, H = 10;
+  function draw(f){
+    var out = [];
+    for (var y = 0; y < H; y++){ var row = ''; for (var x = 0; x < W; x++) row += rr(tvF(x, y, f)); out.push(row); }
+    pre.textContent = out.join('\n');
+  }
+  var pre = document.createElement('pre');
+  pre.className = 'ns-lg-motif';
+  pre.setAttribute('aria-hidden', 'true');
+  wrap.insertBefore(pre, top);
+  var badge = document.createElement('div');
+  badge.className = 'ns-uc-badge';
+  badge.innerHTML = '<span class="ns-uc-cursor">&#9612;</span> UNDER CONSTRUCTION <span class="ns-uc-cursor">&#9612;</span>';
+  wrap.insertBefore(badge, top);
+  draw(0);
+  if (!RM){
+    var vis = false, f = 0;
+    if ('IntersectionObserver' in window)
+      new IntersectionObserver(function(en){ vis = en[0].isIntersecting; }, {threshold: 0.01}).observe(pre);
+    else vis = true;
+    setInterval(function(){ if (document.hidden || !vis) return; f++; draw(f); }, 160);
+  }
 })();
 </script>
 </body></html>

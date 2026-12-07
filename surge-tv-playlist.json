@@ -399,12 +399,12 @@
     }
    ],
    "loop": true,
-   "live": "EN BUCLE",
+   "live": "ON LOOP",
    "total": 58.3
   },
   {
    "name": "THE TIME MACHINE",
-   "sym": "🕰",
+   "sym": "◷",
    "cls": "lg-time",
    "tag": "A time machine — old Decatur & Alabama news and photographs, drifting by",
    "items": [
@@ -874,7 +874,7 @@
   },
   {
    "name": "DEAD AIR",
-   "sym": "💀",
+   "sym": "☠︎",
    "cls": "lg-dead",
    "tag": "Creature features from the public-domain vault",
    "items": [
@@ -943,7 +943,7 @@
   },
   {
    "name": "RETRO WEATHER",
-   "sym": "⛅",
+   "sym": "☁︎",
    "cls": "lg-wx",
    "tag": "Decatur, AL — WeatherStar style, with jazz",
    "items": [
@@ -960,7 +960,7 @@
   },
   {
    "name": "THE ORATORY",
-   "sym": "🕯",
+   "sym": "†",
    "cls": "lg-oratory",
    "tag": "Bead by Bead — the prayer stream, with a silent-epic film block · DRAFT",
    "items": [
@@ -1014,7 +1014,7 @@
   },
   {
    "name": "THE SURGE REPORT",
-   "sym": "🎙",
+   "sym": "⚡︎",
    "cls": "lg-talk",
    "tag": "All the news, all day — newsreels, NASA film & reflective flashbacks · Morning Edition 7 AM CT · Evening Edition 7 PM CT",
    "talk": true,

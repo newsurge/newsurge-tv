@@ -5,7 +5,7 @@
 // Subject channels parked in api/_parked_subject_feeds.js. Positivity + denylist filters still apply.
 // OUTLET CHANNELS (Sergio's call, Oct 5 2026): the wire is now a channel lineup.
 // Each channel = one outlet's positive stories, grouped CENTER / RIGHT / LEFT (center first, his call).
-// Alex Jones: slot reserved in CENTER — his direct feeds are all down as of Oct 5 2026 (infowars.com bot-walled + "Off Air", banned.video rebuilding, GCN RSS 522, Google News only stale/legal coverage). Wire it when reachable.
+// Alex Jones (updated Dec 6 2026): WIRED in CENTER via alexjoneslive.com/feed/ plus a Google News site:infowars.com fallback, so the channel never silently empties if the single direct feed dies. Runs RAW, capped at 4 (see RAW_CATS / MAX_OVERRIDE below).
 // Subject channels parked in api/_parked_subject_feeds.js. Positivity + denylist filters still apply.
 const FEEDS = {
   // ---- CENTER ----
@@ -52,6 +52,9 @@ const FEEDS = {
   ],
   alexjones: [
     { name: 'Alex Jones Live', site: 'https://www.alexjoneslive.com', url: 'https://www.alexjoneslive.com/feed/' },
+    // Dec 6 2026 fallback: his own outlet's stories via Google News, so a
+    // dead direct feed degrades the channel instead of erasing it.
+    { name: 'Infowars via Google News', site: 'https://www.infowars.com', url: 'https://news.google.com/rss/search?q=site:infowars.com+when:7d&hl=en-US&gl=US&ceid=US:en' },
   ],
   // ---- FAITH (Sergio's call, Nov 12 2026: EWTN is a news source) ----
   // Dedicated Catholic/Christian channel: DENY-filtered but NOT positivity-gated
