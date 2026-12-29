@@ -336,8 +336,8 @@
     {
      "title": "My Man Godfrey",
      "kind": "Feature \u00b7 1936",
-     "dur": 5687.1,
-     "url": "https://archive.org/download/my-man-godfrey-1936/My%20Man%20Godfrey1936.mp4"
+     "dur": 5687.11,
+     "url": "https://archive.org/download/my-man-godfrey-1936/My%20Man%20Godfrey1936.ia.mp4"
     },
     {
      "title": "A Star Is Born",
@@ -366,8 +366,8 @@
     {
      "title": "Angel and the Badman",
      "kind": "Feature \u00b7 1947",
-     "dur": 6007.02,
-     "url": "https://archive.org/download/angel-and-the-badman-1947/Angel%20and%20the%20Badman%20(1947).mp4"
+     "dur": 6007.0,
+     "url": "https://archive.org/download/angel-and-the-badman-1947/Angel%20and%20the%20Badman%20(1947).ia.mp4"
     },
     {
      "title": "Blue Steel",
@@ -383,7 +383,7 @@
     }
    ],
    "live": "LIVE",
-   "total": 91445.13
+   "total": 91445.12
   },
   {
    "name": "THE LOOP",
@@ -874,7 +874,7 @@
      "title": "Superman: Electric Earthquake (1942)",
      "kind": "Fleischer Superman \u00b7 1942",
      "dur": 524.91,
-     "url": "https://archive.org/download/fleischer-superman/Max%20Fleischer%27s%20Superman%EF%BC%9A%20Electric%20Earthquake%20%281942%3B%20HD%29.mp4"
+     "url": "https://archive.org/download/fleischer-superman/Max%20Fleischer%27s%20Superman%EF%BC%9A%20The%20Electric%20Earthquake%20%281942%3B%20HD%29.mp4"
     },
     {
      "title": "Superman: Volcano (1942)",
@@ -970,8 +970,8 @@
     {
      "title": "El autom\u00f3vil gris (1919)",
      "kind": "Cine mudo mexicano \u00b7 la original de 1919",
-     "dur": 7020,
-     "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/El_autom%C3%B3vil_gris_%281919%29.webm"
+     "dur": 6671.74,
+     "url": "https://archive.org/download/ElAutomvilGris/El_autom%C3%B3vil_gris.mp4"
     },
     {
      "title": "La noche de los muertos vivientes (1968)",
@@ -987,7 +987,7 @@
     }
    ],
    "live": "EN VIVO",
-   "total": 17157.74
+   "total": 16809.48
   },
   {
    "name": "DEAD AIR",
@@ -1012,8 +1012,8 @@
      "title": "Carnival of Souls",
      "year": 1962,
      "kind": "Feature film",
-     "dur": 4940.83,
-     "url": "https://archive.org/download/CarnivalOfSouls1962/Carnival_of_Souls.mp4"
+     "dur": 4940.84,
+     "url": "https://archive.org/download/CarnivalOfSouls1962/Carnival_of_Souls_512kb.mp4"
     },
     {
      "title": "The Last Man on Earth",
@@ -1056,7 +1056,7 @@
     }
    ],
    "live": "LIVE",
-   "total": 43349.49
+   "total": 43349.5
   },
   {
    "name": "RETRO WEATHER",
